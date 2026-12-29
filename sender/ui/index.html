@@ -76,7 +76,7 @@ h3{font-size:1.05rem;font-weight:700;letter-spacing:var(--title-sp)}
 #linkstat[data-conn=wrongpin] i{background:var(--bad)}
 #linkstat b{font-weight:700}
 @keyframes blink{50%{opacity:.25}}
-@media (prefers-reduced-motion:reduce){#linkstat i{animation:none}}
+@media (prefers-reduced-motion:reduce){#linkstat[data-conn] i{animation:none}}
 
 /* ---- Shared controls --------------------------------------------------- */
 main{min-width:0;min-height:0;position:relative}

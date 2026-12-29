@@ -27,7 +27,7 @@ header p{color:var(--dim);font-size:.9rem}
 #lamp[data-conn=on] i{background:var(--ok)}
 #lamp[data-conn=idle] i{background:var(--accent);animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:.25}}
-@media (prefers-reduced-motion:reduce){#lamp i{animation:none}}
+@media (prefers-reduced-motion:reduce){#lamp[data-conn] i{animation:none}}
 
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:1.1rem;padding:.8rem .9rem}
 .cap{font-size:.85rem;color:var(--dim);margin-bottom:.45rem}
